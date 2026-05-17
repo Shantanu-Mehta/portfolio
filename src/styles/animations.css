@@ -1,0 +1,40 @@
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.blink-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes type {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes crt-flicker {
+  0% { opacity: 0.95; text-shadow: 0 0 8px rgba(0,255,200,0.6); }
+  5% { opacity: 0.8; text-shadow: none; }
+  10% { opacity: 1; text-shadow: 0 0 10px rgba(0,255,200,0.8); }
+  15% { opacity: 0.9; text-shadow: 0 0 8px rgba(0,255,200,0.6); }
+  100% { opacity: 0.95; text-shadow: 0 0 8px rgba(0,255,200,0.6); }
+}
+
+.flicker {
+  animation: crt-flicker 4s infinite alternate;
+}
+
+@keyframes bootFadeOut {
+  0% { opacity: 1; visibility: visible; }
+  90% { opacity: 1; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+.boot-sequence {
+  animation: bootFadeOut 3s forwards;
+}
+
+@keyframes scanline-anim {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 100vh; }
+}

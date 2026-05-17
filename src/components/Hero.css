@@ -1,0 +1,76 @@
+.boot-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--bg-primary);
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 40px;
+  font-family: var(--font-body);
+  color: var(--accent);
+}
+
+.boot-text p {
+  margin-bottom: 10px;
+}
+
+.hero-section {
+  align-items: center;
+  text-align: left;
+}
+
+.terminal-window {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.hero-terminal-content {
+  padding: 50px;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.command-line {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 5rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.typewriter {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: type 2s steps(20, end) forwards;
+}
+
+.hero-subtitle {
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  margin-bottom: 40px;
+  font-family: var(--font-display);
+}
+
+.hero-actions {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+}

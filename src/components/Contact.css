@@ -1,0 +1,99 @@
+.contact-window {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-content {
+  padding: 30px;
+}
+
+.terminal-info {
+  margin-bottom: 25px;
+  color: var(--text-secondary);
+}
+
+.terminal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.prompt-label {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.terminal-input {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--border-light);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  padding: 10px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.terminal-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 5px rgba(0, 255, 200, 0.3);
+}
+
+.submit-btn {
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+.status-message {
+  margin-top: 15px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+
+.status-message.processing {
+  color: #ffbd2e;
+  animation: blink 1s infinite;
+}
+
+.status-message.success {
+  color: #27c93f;
+}
+
+.social-links {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--border-light);
+}
+
+.social-links p {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-light);
+  padding: 5px 15px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  transition: all 0.2s;
+}
+
+.social-icon:hover {
+  background-color: var(--accent-dim);
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: var(--glow);
+}
